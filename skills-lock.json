@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "architecture-diagrams": {
+      "source": "aj-geddes/useful-ai-prompts",
+      "commit": "3f5182cfd739fc113f4af5244a1cf342ad7f7911",
+      "sourceType": "github",
+      "skillPath": "skills/architecture-diagrams/SKILL.md",
+      "computedHash": "a3292a83e0adca87bac3e1e40c0f15370212d81dbd2b012fa21e3643fed92c57"
+    }
+  }
+}
